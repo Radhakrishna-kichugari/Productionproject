@@ -41,6 +41,21 @@ namespace Productionproject.Migrations
 
                     b.ToTable("Products");
                 });
+
+            modelBuilder.Entity("Productionproject.Entities.ProductCategories", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("ProductCategories");
+                });
 #pragma warning restore 612, 618
         }
     }

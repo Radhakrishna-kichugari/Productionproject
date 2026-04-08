@@ -9,5 +9,6 @@ namespace Productionproject.Data
         {
         }
         public DbSet<Product> Products { get; set; }
+        public DbSet<ProductCategories> ProductCategories { get; set; }
     }
 }
